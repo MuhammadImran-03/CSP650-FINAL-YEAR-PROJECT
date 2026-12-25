@@ -1,0 +1,37 @@
+# Ignore files that contain API keys / secrets
+html/project-FYP/website/content/ai_analyzer.py
+html/project-FYP/website/content/chat/chat-backend.php
+
+# Ignore environment files and keys
+.env
+.env.*
+*.pem
+*.key
+config.local.php
+
+# Ignore Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Ignore dependencies & logs
+node_modules/
+vendor/
+*.log
+*.sqlite
+*.db
+*.sql
+*.tar
+*.zip
+*.rar
+*.bak
+
+# Ignore OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

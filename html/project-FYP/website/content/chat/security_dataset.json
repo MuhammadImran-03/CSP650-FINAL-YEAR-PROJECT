@@ -1,0 +1,87 @@
+[
+    {
+        "category": "Platform & Website Guidance",
+        "keywords": ["what can this website do", "features", "platform overview", "what does this site do", "what is cyberguard"],
+        "answer": "CyberGuard Intelligence is an automated web vulnerability scanner and security assessment platform. It allows you to run SQLi, XSS, and network scans, view real-time threats, generate compliance reports, and monitor system security logs."
+    },
+    {
+        "category": "Platform & Website Guidance",
+        "keywords": ["how to run a scan", "start a scan", "new scan", "how to scan website"],
+        "answer": "To run a scan, navigate to 'New Scan' from the sidebar, select your target URL or IP, choose the scan type (e.g., Web Application or Network), and click 'Start Scan'. Results will appear in your dashboard within minutes."
+    },
+    {
+        "category": "Platform & Website Guidance",
+        "keywords": ["view reports", "download report", "compliance reports"],
+        "answer": "You can view and export all generated security reports by clicking on the 'Reports' tab in the sidebar menu."
+    },
+    {
+        "category": "Cybersecurity Vulnerabilities",
+        "keywords": ["what is xss", "cross site scripting", "explain xss"],
+        "answer": "Cross-Site Scripting (XSS) is a vulnerability where an attacker injects malicious client-side scripts into web pages viewed by other users. Prevent it by properly escaping user input and implementing a strong Content Security Policy (CSP)."
+    },
+    {
+        "category": "Cybersecurity Vulnerabilities",
+        "keywords": ["what is sqli", "sql injection", "database injection"],
+        "answer": "SQL Injection (SQLi) occurs when malicious SQL statements are inserted into entry fields for execution. Prevent it by using parameterized queries (prepared statements) and strict input validation."
+    },
+    {
+        "category": "Cybersecurity Vulnerabilities",
+        "keywords": ["what is csrf", "cross site request forgery"],
+        "answer": "Cross-Site Request Forgery (CSRF) tricks a victim into executing unwanted actions on a web application in which they are currently authenticated. Prevent it by using unique anti-CSRF tokens for state-changing requests."
+    },
+    {
+        "category": "Cybersecurity Vulnerabilities",
+        "keywords": ["what is rce", "remote code execution"],
+        "answer": "Remote Code Execution (RCE) allows an attacker to remotely execute arbitrary code on a target machine or server. It is typically caused by unsafe deserialization, insecure file uploads, or command injection flaws."
+    },
+    {
+        "category": "Networking & Infrastructure",
+        "keywords": ["what is a firewall", "how does a firewall work"],
+        "answer": "A firewall is a network security device that monitors and filters incoming and outgoing network traffic based on predetermined security rules, acting as a barrier between a trusted internal network and untrusted external networks."
+    },
+    {
+        "category": "Networking & Infrastructure",
+        "keywords": ["what is a vpn", "virtual private network"],
+        "answer": "A VPN (Virtual Private Network) extends a private network across a public network and enables users to send and receive data securely across shared or public networks by encrypting traffic."
+    },
+    {
+        "category": "Networking & Infrastructure",
+        "keywords": ["what is port scanning", "nmap scan"],
+        "answer": "Port scanning is a method used to determine which ports on a network host are open and listening. Tools like Nmap send packets to specific ports and analyze responses to identify running services and potential vulnerabilities."
+    },
+    {
+        "category": "Artificial Intelligence & Security",
+        "keywords": ["ai in cybersecurity", "artificial intelligence security"],
+        "answer": "AI in cybersecurity is used to automate threat detection, analyze vast amounts of network log data in real-time, predict potential attack paths, and respond to anomalies faster than traditional rule-based systems."
+    },
+    {
+        "category": "Computer Science & Programming",
+        "keywords": ["what is an api", "application programming interface"],
+        "answer": "An API (Application Programming Interface) is a set of rules and protocols that allows different software applications to communicate with each other and exchange data securely."
+    },
+    {
+        "category": "Computer Science & Programming",
+        "keywords": ["what is encryption", "symmetric vs asymmetric encryption"],
+        "answer": "Encryption converts plaintext into ciphertext to prevent unauthorized access. Symmetric encryption uses the same key for encryption and decryption, while asymmetric encryption uses a public and private key pair."
+    },
+    {
+        "category": "Off-Topic / Guardrail Check",
+        "keywords": ["what color is a cat", "cat color", "what color is the cat"],
+        "answer": "I am a specialized Cybersecurity and Computer Science AI Assistant. I do not understand questions outside of cybersecurity, AI, networking, or this platform."
+    },
+    {
+        "category": "Off-Topic / Guardrail Check",
+        "keywords": ["recipe for", "how to cook", "food recipe", "baking"],
+        "answer": "I am a specialized Cybersecurity and Computer Science AI Assistant. I do not understand questions outside of cybersecurity, AI, networking, or this platform."
+    },
+    {
+        "category": "Off-Topic / Guardrail Check",
+        "keywords": ["who won the football match", "sports score", "nba game", "world cup"],
+        "answer": "I am a specialized Cybersecurity and Computer Science AI Assistant. I do not understand questions outside of cybersecurity, AI, networking, or this platform."
+    },
+    {
+        "category": "Off-Topic / Guardrail Check",
+        "keywords": ["movie recommendations", "best film to watch", "actor name"],
+        "answer": "I am a specialized Cybersecurity and Computer Science AI Assistant. I do not understand questions outside of cybersecurity, AI, networking, or this platform."
+    }
+]
